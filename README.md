@@ -1,6 +1,7 @@
 # Geekville
 
-A single-player PC game set in a small open town: collect vapes, learn smoke tricks, trade with dealers.
+A PC game set in a small open town: collect vapes, learn smoke tricks, trade with dealers. Make your own character
+and play alone or with up to 7 friends: one of you hosts, the others join with a code.
 For adults. Test build.
 
 **Download:** open the [latest version](https://github.com/tufftara/geekville/releases/latest) and get `Geekville.zip`.
